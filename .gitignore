@@ -45,3 +45,7 @@ Thumbs.db
 *.db
 *.sqlite
 
+# Uploads (user uploaded files)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
